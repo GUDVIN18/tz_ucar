@@ -21,3 +21,8 @@ uvicorn main:app --reload
 docker build -t tz_app .
 ## Запустите контейнер:
 docker run -d -p 8000:8000 tz_app
+
+# Endpoint
+post - /incidents/
+get - /incidents/
+put - /incidents/{incident_id}
